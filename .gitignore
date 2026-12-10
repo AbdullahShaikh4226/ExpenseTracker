@@ -1,0 +1,14 @@
+# build output
+build/
+*.exe
+*.o
+
+# editor and OS files
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
+~$*
+
+# temporary files from a save in progress
+data/*.tmp

@@ -1,0 +1,162 @@
+id,date,category,amount,note
+1,01-06-2026,Rent,15000.00,monthly rent
+2,01-06-2026,Groceries,1050.00,weekly groceries
+3,03-06-2026,Health,1500.00,gym fee
+4,05-06-2026,Bills,999.00,internet
+5,05-06-2026,Health,700.00,doctor visit
+6,06-06-2026,Entertainment,750.00,board game cafe
+7,08-06-2026,Transport,340.00,metro card recharge
+8,09-06-2026,Food,420.50,lunch
+9,11-06-2026,Food,500.50,zomato order
+10,11-06-2026,Food,470.00,zomato order
+11,12-06-2026,Bills,649.00,netflix
+12,13-06-2026,Transport,800.00,petrol
+13,14-06-2026,Transport,800.00,petrol
+14,16-06-2026,Food,450.00,coffee
+15,18-06-2026,Food,230.00,biryani
+16,18-06-2026,Food,420.50,dinner
+17,20-06-2026,Entertainment,650.00,concert ticket
+18,20-06-2026,Bills,1450.00,electricity
+19,21-06-2026,Shopping,1400.00,kitchen items
+20,21-06-2026,Transport,70.00,ola ride
+21,22-06-2026,Groceries,700.00,milk and bread
+22,23-06-2026,Transport,70.00,metro card recharge
+23,24-06-2026,Food,260.00,office canteen
+24,27-06-2026,Shopping,1300.00,headphones
+25,27-06-2026,Transport,210.00,bus pass
+26,28-06-2026,Transport,70.00,bus pass
+27,29-06-2026,Transport,800.00,petrol
+28,29-06-2026,Groceries,1850.00,vegetables and fruit
+29,30-06-2026,Food,220.00,chai and samosa
+30,01-07-2026,Rent,15000.00,monthly rent
+31,01-07-2026,Transport,60.00,auto
+32,02-07-2026,Transport,200.00,auto
+33,03-07-2026,Health,1500.00,gym fee
+34,03-07-2026,Health,360.00,vitamins
+35,04-07-2026,Food,230.50,chai and samosa
+36,05-07-2026,Bills,999.00,internet
+37,05-07-2026,Entertainment,700.00,board game cafe
+38,05-07-2026,Food,250.50,coffee
+39,05-07-2026,Food,460.50,juice
+40,07-07-2026,Groceries,950.00,dmart run
+41,09-07-2026,Food,220.00,coffee
+42,10-07-2026,Food,580.00,dinner
+44,12-07-2026,Bills,649.00,netflix
+45,14-07-2026,Transport,130.00,metro card recharge
+46,14-07-2026,Food,350.00,juice
+47,15-07-2026,Food,300.50,biryani
+48,16-07-2026,Transport,800.00,petrol
+49,16-07-2026,Food,440.50,pizza night
+50,18-07-2026,Entertainment,550.00,concert ticket
+51,19-07-2026,Groceries,800.00,rice and dal
+52,19-07-2026,Shopping,950.00,headphones
+53,20-07-2026,Bills,1980.00,electricity
+54,24-07-2026,Groceries,1200.00,milk and bread
+55,25-07-2026,Shopping,1500.00,new shoes
+56,28-07-2026,Transport,250.00,metro card recharge
+58,31-07-2026,Food,200.00,pizza night
+59,01-08-2026,Rent,15000.00,monthly rent
+60,03-08-2026,Health,1500.00,gym fee
+61,05-08-2026,Bills,999.00,internet
+62,06-08-2026,Food,350.00,swiggy order
+63,08-08-2026,Food,570.00,pizza night
+64,09-08-2026,Groceries,850.00,dmart run
+65,09-08-2026,Shopping,1100.00,backpack
+66,09-08-2026,Shopping,1150.00,backpack
+67,09-08-2026,Food,350.00,lunch
+68,09-08-2026,Food,210.00,biryani
+69,10-08-2026,Transport,120.00,uber to office
+70,12-08-2026,Transport,180.00,metro card recharge
+71,12-08-2026,Bills,649.00,netflix
+72,14-08-2026,Groceries,2050.00,vegetables and fruit
+73,20-08-2026,Bills,2150.00,electricity
+74,23-08-2026,Transport,800.00,petrol
+75,24-08-2026,Food,390.50,chai and samosa
+76,24-08-2026,Food,140.00,breakfast
+77,25-08-2026,Food,270.00,lunch
+79,26-08-2026,Groceries,1450.00,dmart run
+81,28-08-2026,Transport,800.00,petrol
+82,29-08-2026,Food,360.50,lunch
+83,29-08-2026,Transport,230.00,bus pass
+84,30-08-2026,Entertainment,850.00,movie tickets
+85,01-09-2026,Rent,15000.00,monthly rent
+86,02-09-2026,Food,270.00,office canteen
+87,03-09-2026,Health,1500.00,gym fee
+88,04-09-2026,Food,490.50,breakfast
+89,04-09-2026,Food,450.00,juice
+90,05-09-2026,Shopping,1700.00,headphones
+91,05-09-2026,Bills,999.00,internet
+92,06-09-2026,Entertainment,850.00,concert ticket
+93,06-09-2026,Food,280.00,juice
+94,06-09-2026,Transport,320.00,uber to office
+95,06-09-2026,Transport,210.00,metro card recharge
+96,07-09-2026,Food,290.00,dinner
+97,12-09-2026,Transport,360.00,metro card recharge
+98,12-09-2026,Bills,649.00,netflix
+99,14-09-2026,Food,450.50,lunch
+100,15-09-2026,Transport,800.00,petrol
+101,15-09-2026,Food,180.50,chai and samosa
+102,16-09-2026,Health,520.00,doctor visit
+103,17-09-2026,Groceries,2000.00,dmart run
+104,17-09-2026,Food,160.00,juice
+105,19-09-2026,Food,250.00,chai and samosa
+106,20-09-2026,Bills,1350.00,electricity
+107,21-09-2026,Food,180.00,pizza night
+108,23-09-2026,Groceries,1200.00,rice and dal
+109,27-09-2026,Shopping,1450.00,headphones
+110,28-09-2026,Food,290.00,biryani
+111,29-09-2026,Groceries,2000.00,milk and bread
+112,30-09-2026,Food,140.00,pizza night
+113,01-10-2026,Rent,15000.00,monthly rent
+114,01-10-2026,Food,510.00,dinner
+115,02-10-2026,Food,530.50,zomato order
+116,02-10-2026,Food,160.00,lunch
+117,02-10-2026,Food,150.00,snacks
+118,03-10-2026,Food,570.00,swiggy order
+119,03-10-2026,Health,1500.00,gym fee
+120,04-10-2026,Entertainment,450.00,movie tickets
+121,05-10-2026,Bills,999.00,internet
+122,05-10-2026,Transport,180.00,bus pass
+123,08-10-2026,Food,190.00,pizza night
+124,10-10-2026,Transport,800.00,petrol
+125,12-10-2026,Bills,649.00,netflix
+126,16-10-2026,Food,450.00,coffee
+127,17-10-2026,Shopping,1500.00,headphones
+128,20-10-2026,Food,370.00,swiggy order
+129,20-10-2026,Bills,1800.00,electricity
+130,21-10-2026,Food,510.00,biryani
+131,23-10-2026,Food,140.00,office canteen
+132,24-10-2026,Groceries,1550.00,rice and dal
+133,24-10-2026,Groceries,1650.00,vegetables and fruit
+134,26-10-2026,Food,290.50,coffee
+135,26-10-2026,Food,310.00,juice
+136,29-10-2026,Transport,210.00,auto
+137,30-10-2026,Groceries,2050.00,vegetables and fruit
+138,31-10-2026,Shopping,1050.00,books
+139,31-10-2026,Food,290.00,dinner
+140,01-11-2026,Rent,15000.00,monthly rent
+141,02-11-2026,Groceries,1850.00,weekly groceries
+142,02-11-2026,Food,420.00,biryani
+143,03-11-2026,Health,1500.00,gym fee
+144,04-11-2026,Transport,140.00,metro card recharge
+145,04-11-2026,Food,310.00,office canteen
+146,05-11-2026,Bills,999.00,internet
+147,06-11-2026,Food,560.00,pizza night
+148,07-11-2026,Shopping,1899.00,headphones
+149,08-11-2026,Entertainment,700.00,movie tickets
+150,08-11-2026,Food,185.00,chai and samosa
+151,09-11-2026,Health,320.00,pharmacy
+152,09-11-2026,Food,640.00,dinner with friends
+153,10-11-2026,Groceries,1350.00,vegetables and fruit
+154,11-11-2026,Transport,230.00,uber to office
+155,11-11-2026,Food,275.00,lunch
+156,12-11-2026,Bills,649.00,netflix
+157,13-11-2026,Food,590.00,zomato order
+158,14-11-2026,Food,380.00,breakfast
+159,14-11-2026,Shopping,1450.00,jeans
+160,15-11-2026,Food,410.00,lunch with team
+163,16-11-2026,eating out,1200.00,team party
+161,17-11-2026,Food,250.00,lunch with team
+162,17-11-2026,Food,600.00,dinner
+164,17-11-2026,Food,250.00,lunch with team
+165,18-11-2026,Food,250.00,lunch with team
